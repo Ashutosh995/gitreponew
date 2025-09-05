@@ -1,2 +1,3 @@
-hello first git
-new feature
+second feature
+first feature
+third feature
